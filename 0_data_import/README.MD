@@ -29,6 +29,18 @@ Markerset
 The marker set used during these motion capture dat collection is described [in this file](c3d/Marker%20Set%20Description%20GC5.pdf)
 
 
+Data Processing in [Move3d](https://move3d.jointkinetics.com/)
+-------------------------
+
+* Marker data are unfiltered
+* Ground reaction forces are filtered using a zero-lag lowpass Butterworth filter (4th order, 20 Hz cutoff)
+* Raw EMG signals have been processed as follows:
+   * high-pass filtered (zero-lag Butterworth filter, 4th order, 30 Hz cutoff frequency)
+   * full-wave rectification 
+   * low-pass filtered (zero-lag Butterworth filter, 4th order, 6 Hz cutoff frequency)
+   * normalised to the maximum value for that signal in the considered trial.
+
+
 eTibia data
 ------------
 
