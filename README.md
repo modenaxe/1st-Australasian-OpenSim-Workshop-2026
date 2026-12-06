@@ -12,7 +12,7 @@
 | 08:30–09:00 | Check your OpenSim installation |
 | 09:00–09:20 | Welcome & OpenSim overview |
 | 09:20–10:20 | Participant introductions |
-| 10:20–11:00 | [Data import & OpenSim GUI overview](./0_data_import/) |
+| 10:20–11:00 | [Data import & OpenSim GUI overview](./00_data_import/) |
 | 11:00–11:30 | Coffee break |
 | 11:30–12:00 | [Scaling & marker set](./03_scaling/) |
 | 12:00–13:00 | Work on your own project |
