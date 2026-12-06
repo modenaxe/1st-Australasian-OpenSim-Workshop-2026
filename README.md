@@ -42,7 +42,7 @@
 | 16:30–17:30 | Work on your own project |
 | 18:00 | Social activity at Maybe Frank* |
 
-*The social activity is sponsored by LOGEMAS.*
+*The social activity is sponsored by [LOGEMAS](https://logemas.com/).* <a href="https://logemas.com/"><img src="https://logemas.com/wp-content/uploads/2026/02/LOG_IDENTITY_ICON_NAVY_BLUE.webp" alt="LOGEMAS logo" width="24"></a>
 
 ### Day 3 — Friday 11 December
 
