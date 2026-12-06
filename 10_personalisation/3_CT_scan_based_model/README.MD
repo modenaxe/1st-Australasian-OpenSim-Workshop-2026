@@ -1,0 +1,1 @@
+Model built for illustration purposes by Luca Modenese using data from the 5th Grand Challenge for the first Australasian OpenSim Workshop. Pelvis and foot geometries (only partially available on the original dataset) have been replaced with complete geometries. Do not use for research.
