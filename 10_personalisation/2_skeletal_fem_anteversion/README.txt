@@ -1,3 +1,5 @@
-The baseline model that we have used has 12 degrees of femoral anteversion.
-Models are generated using the bone deformation tool available at https://github.com/modenaxe/msk-bone-deformation.
-Reference results of the simulations (obtained with Rajagopal2015.osim) can be found at https://github.com/modenaxe/femoral-anteversion-paper.
+# Model personalisation session: femoral anteversion
+
+* The baseline model that we have used has 12 degrees of femoral anteversion.
+* Provided models were generated using the [bone deformation tool](https://github.com/modenaxe/msk-bone-deformation) published by [Modenese et al. Gait & Posture, 2021](https://doi.org/10.1016/j.gaitpost.2021.06.014).
+* Reference results of the simulations, obtained with Rajagopal2015.osim, can be found at https://github.com/modenaxe/femoral-anteversion-paper.
